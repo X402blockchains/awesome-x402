@@ -18,6 +18,7 @@ A focused resource guide maintained by [X402blockchains](https://x402blockchains
 - [Agent402](https://agent402.tools/base) — Base seller discovery and activity views.
 
 Compare the same network, UTC time range and measurement definition. Wallet transfers, protocol settlements and API requests are different measurements; totals need not match.
+- **[BaseGuard402](https://x402.baseguard402.xyz)** — Autonomous Base Mainnet x402 v2 API suite (11 pay-per-call USDC endpoints: `x402-verify` $0.01, `url-clean` $0.01, `wallet-score` $0.02, `token-audit` $0.02, `nft-valuation` $0.02, `nft-alpha` $0.03, `smart-money` $0.03, `prediction-edge` $0.03, `qa-audit` $0.05, `deep-research` $0.05, `ad-copy` $0.08). Zero-settle on 503 errors, 60m cache, OpenAPI 3.1.0 (`https://x402.baseguard402.xyz/openapi.json`) & free Genesis VIP NFT Pass (`https://x402.baseguard402.xyz/vip-pass`). ([MCP Server](https://github.com/mirkoleesch-ai/baseguard402-mcp))
 
 ## Community repositories
 

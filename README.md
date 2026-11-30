@@ -28,6 +28,7 @@ Compare the same network, UTC time range and measurement definition. Wallet tran
 ## Developer tools
 
 - [Agent Payment Node](https://github.com/nuanu-ai/agent-payment-node) — Open-source (MIT) local CLI and stdio MCP payment runtime for AI agents. x402 purchases (EVM `exact` and Solana `exact`) run unattended only within an x402 policy the owner sets per chain and token, with per-payment and balance caps; creating or raising that policy needs the foreground terminal. Direct transfers are signed only after the owner approves them in a foreground terminal. macOS Apple Silicon with Node 24 only; Linux and Windows are unsupported. [Documentation](https://github.com/nuanu-ai/agent-payment-node/blob/main/docs/x402-any-seller.md) · [Support](https://github.com/nuanu-ai/agent-payment-node/issues) · No official X profile.
+- [Paydlux](https://paydlux.com) — Open-source (MIT, TypeScript) payment infrastructure for AI agents: [check.paydlux.com](https://check.paydlux.com) vets a 402 endpoint's own payment terms before an agent pays (0.08 XLM per report, ledger-verified on Stellar mainnet; free quick verdict at `POST /free`), and the `@paydlux/agent` MCP server runs purchases through a spending mandate enforced as a Stellar ledger signer, so a human-set ceiling survives a compromised agent. [OpenAPI](https://paydlux.com/openapi.json) | [GitHub](https://github.com/Mesher589/paydlux) | [llms.txt](https://paydlux.com/llms.txt)
 
 ## Suggest a resource
 

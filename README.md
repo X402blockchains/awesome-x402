@@ -28,6 +28,7 @@ Compare the same network, UTC time range and measurement definition. Wallet tran
 ## Developer tools
 
 - [Agent Payment Node](https://github.com/nuanu-ai/agent-payment-node) — Open-source (MIT) local CLI and stdio MCP payment runtime for AI agents. x402 purchases (EVM `exact` and Solana `exact`) run unattended only within an x402 policy the owner sets per chain and token, with per-payment and balance caps; creating or raising that policy needs the foreground terminal. Direct transfers are signed only after the owner approves them in a foreground terminal. macOS Apple Silicon with Node 24 only; Linux and Windows are unsupported. [Documentation](https://github.com/nuanu-ai/agent-payment-node/blob/main/docs/x402-any-seller.md) · [Support](https://github.com/nuanu-ai/agent-payment-node/issues) · No official X profile.
+- [cf-x402-mcp](https://github.com/xgbtxy/cf-x402-mcp) — Open-source (MIT) Cloudflare Workers x402 v2 Streamable-HTTP MCP and REST server settling in USDC on Base (`eip155:8453`). Exposes 5 tools (`ci_log_sieve`, `repo_sec_triage`, `market_edge_feed`, `web_md_distill`, `llm_cost_router`) at $0.01–$0.02/call with free `sample=true` previews and Official MCP Registry listing (`io.github.xgbtxy/cf-x402-mcp`). [Live Endpoint](https://cf-x402-mcp.yan8925298.workers.dev/mcp) · [OpenAPI](https://cf-x402-mcp.yan8925298.workers.dev/openapi.json) · [x402scan](https://www.x402scan.com/server/9b24c611-587b-49f1-940c-c8c93b4b8bec)
 
 ## Suggest a resource
 

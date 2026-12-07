@@ -49,6 +49,7 @@ Compare the same network, UTC time range and measurement definition. Wallet tran
 ## x402 APIs and MCP services
 
 - [NovaCraft x402 API](https://github.com/z121245017-ai/novacraft-x402-api) — Base Mainnet USDC (`eip155:8453`) x402 resource reference (REST and Streamable HTTP `/mcp` via PayAI facilitator) listing Solidity security triage (`$0.05`), token risk briefs (`$0.02`), and launch video storyboards (`$0.03`). Scoped strictly to the Base Mainnet (`eip155:8453`) reference; additional networks or routes described in upstream documentation and individual paid deliveries are outside the scope of this listing. [Base Discovery](https://novacraft-x402-api-981337528602.us-central1.run.app/.well-known/x402.json) · [MCP Endpoint](https://novacraft-x402-api-981337528602.us-central1.run.app/mcp) · [Stdio MCP](https://github.com/z121245017-ai/novacraft-mcp) · [Operator X](https://x.com/royal121245).
+- [Scavenger Security Labs](https://api.leanupjs.org) — Pay-per-call x402 v2 security audits on Base Mainnet USDC (`eip155:8453`) providing live EVM bytecode and EIP-3009 settlement-hook inspection (`/audit/evm-hook-check`, `$0.02`) and Solana SPL rug-pull concentration audits (`/audit/solana-rug-check`, `$0.05`), plus Remote Streamable HTTP MCP (`/mcp`). [Docs](https://api.leanupjs.org/docs) · [Example](https://api.leanupjs.org/example) · [OpenAPI](https://api.leanupjs.org/openapi.json) · [x402 Manifest](https://api.leanupjs.org/.well-known/x402).
 
 ## Suggest a resource
 

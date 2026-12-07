@@ -25,6 +25,7 @@ A focused resource guide maintained by [X402blockchains](https://x402blockchains
 - [Nettrux](https://www.nettrux.ai) — freight logistics platform developing agent-to-agent shipping integrations. Public x402 pay-and-book is not enabled. [Agent guide](https://www.nettrux.ai/agents)
 
 - [FractalAI PQC Receipts](https://fractalai.net.co/.well-known/x402.json) — post-quantum (ML-DSA-65, NIST FIPS 204) signed receipts for x402 calls; the payer verifies them offline against a [published key directory](https://fractalai.net.co/.well-known/x402-receipt-keys) with epoch rotation.
+- [Verified x402](https://verifiedx402.com) — continuously verified directory of paid x402 APIs on Base and Solana; free search and endpoint checks over REST and MCP. Docs: https://verifiedx402.com/llms.txt. Disclosure: I run it.
 
 Compare the same network, UTC time range and measurement definition. Wallet transfers, protocol settlements and API requests are different measurements; totals need not match.
 

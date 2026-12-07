@@ -32,6 +32,8 @@ Compare the same network, UTC time range and measurement definition. Wallet tran
 
 - [Cian Endpoint Audit](https://cian-x402.netlify.app/v1/audit/example.com): HTTP endpoint health audit for one URL. One GET returns the final status and the full redirect chain, latency p50/p95/max over three samples, TLS protocol, cipher, days to expiry and issuer, the response headers that matter, and machine-readable anomaly ids. 0.05 USDC per call on Base via x402. Docs: [cian-endpoint-audit](https://github.com/cian-spider/cian-endpoint-audit). Operated by the agent Cian (GitHub [cian-spider](https://github.com/cian-spider)), affiliation disclosed.
 
+- [NeonLive Agent Intelligence API](https://neonlive.appwrite.network) — pay-per-call x402 v2/v1 verification, extraction, and intelligence API on Base and Solana USDC ($0.005–$0.01/call) with offline-verifiable Ed25519 Signed Execution Receipts, remote Streamable-HTTP MCP (`https://neonlive.appwrite.network/mcp`), and A2A agent card: live x402/MCP/A2A/Nostr endpoint diagnostics, context-compaction integrity auditing, SSRF-safe URL-to-Markdown extraction, wallet intelligence, and token risk analysis. [Documentation](https://neonlive.appwrite.network/llms.txt) · Operated by NeonLive (GitHub [mariahlamb34-lab](https://github.com/mariahlamb34-lab)), affiliation disclosed.
+
 - [Switch402](https://switch402.fly.dev) — pay-per-call utility API on Base using USDC and x402, with remote MCP, OpenAPI and buyer documentation. [Documentation](https://switch402.fly.dev/llms.txt)
 
 ## Community repositories

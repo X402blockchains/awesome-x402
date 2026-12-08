@@ -50,6 +50,8 @@ Compare the same network, UTC time range and measurement definition. Wallet tran
 
 - [NovaCraft x402 API](https://github.com/z121245017-ai/novacraft-x402-api) — Base Mainnet USDC (`eip155:8453`) x402 resource reference (REST and Streamable HTTP `/mcp` via PayAI facilitator) listing Solidity security triage (`$0.05`), token risk briefs (`$0.02`), and launch video storyboards (`$0.03`). Scoped strictly to the Base Mainnet (`eip155:8453`) reference; additional networks or routes described in upstream documentation and individual paid deliveries are outside the scope of this listing. [Base Discovery](https://novacraft-x402-api-981337528602.us-central1.run.app/.well-known/x402.json) · [MCP Endpoint](https://novacraft-x402-api-981337528602.us-central1.run.app/mcp) · [Stdio MCP](https://github.com/z121245017-ai/novacraft-mcp) · [Operator X](https://x.com/royal121245).
 
+- [Taiwan & Chinese-language x402 API](https://tw-x402-api.cashmaker.workers.dev) — Taiwan and Chinese-language utilities for AI agents over x402 v2, USDC on Base mainnet (`eip155:8453`) via the PayAI facilitator: Taiwan government work calendar 2026–2027 (`$0.001`), Simplified/Traditional Chinese conversion with Taiwan vocabulary (`$0.001` GET, `$0.002` POST), Taiwan company registry lookup by 8-digit business ID and company-name search from MOEA GCIS open data (`$0.005`), and Taiwan business-ID checksum (`$0.001`). [GitHub](https://github.com/KartChang/tw-x402-api) · Affiliation: submitted by the operator.
+
 ## Suggest a resource
 
 Open a pull request with the public URL, a short factual description, category and official documentation. Prefer maintained primary sources. Disclose affiliation. No referral links, fabricated activity metrics or paid ranking.

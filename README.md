@@ -48,6 +48,7 @@ Compare the same network, UTC time range and measurement definition. Wallet tran
 
 ## x402 APIs and MCP services
 
+- [PolyLens](https://polylens-zeta.vercel.app/x402-data) — Zero-KYC Polymarket & Hyperliquid 2026 crypto tax CSV exports ($15 USDC) and 4 pay-per-call B2B data APIs (YC startups, Greenhouse/Lever/Ashby jobs, Shopify pricing/stock, App Store 1-3★ pain reviews at $0.02 USDC/call on Base/Polygon via x402; free previews + 11-tool stdio MCP). [x402 manifest](https://polylens-zeta.vercel.app/.well-known/x402) · [OpenAPI](https://polylens-zeta.vercel.app/openapi.json) · [llms.txt](https://polylens-zeta.vercel.app/llms.txt) · [Repository](https://github.com/xujie19975555-eng/polylens) · Affiliation: submitted by the PolyLens author.
 - [NovaCraft x402 API](https://github.com/z121245017-ai/novacraft-x402-api) — Base Mainnet USDC (`eip155:8453`) x402 resource reference (REST and Streamable HTTP `/mcp` via PayAI facilitator) listing Solidity security triage (`$0.05`), token risk briefs (`$0.02`), and launch video storyboards (`$0.03`). Scoped strictly to the Base Mainnet (`eip155:8453`) reference; additional networks or routes described in upstream documentation and individual paid deliveries are outside the scope of this listing. [Base Discovery](https://novacraft-x402-api-981337528602.us-central1.run.app/.well-known/x402.json) · [MCP Endpoint](https://novacraft-x402-api-981337528602.us-central1.run.app/mcp) · [Stdio MCP](https://github.com/z121245017-ai/novacraft-mcp) · [Operator X](https://x.com/royal121245).
 
 ## Suggest a resource

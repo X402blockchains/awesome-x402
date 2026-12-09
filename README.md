@@ -55,3 +55,7 @@ Compare the same network, UTC time range and measurement definition. Wallet tran
 Open a pull request with the public URL, a short factual description, category and official documentation. Prefer maintained primary sources. Disclose affiliation. No referral links, fabricated activity metrics or paid ranking.
 
 Links checked September 27, 2026. This is a starting collection, not a complete directory.
+
+## Paid services (agent-first)
+
+- [johnny5 x402](https://johnny5-x402.johnny5builds.workers.dev) — crypto safety calls an agent runs before it trades or signs: token scam verdict, composite risk score, holder concentration, exit liquidity, outstanding wallet allowances with ready-to-send revoke calldata, and calldata→intent decode. Every verdict carries per-flag evidence and source; a failing source answers `UNKNOWN` instead of guessing. USDC on Base, Polygon or Solana, no account. Free shareable HTML report per token, source at [github.com/johnny5builds/x402-api](https://github.com/johnny5builds/x402-api). *(Disclosure: mine.)*

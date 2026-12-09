@@ -32,6 +32,8 @@ Compare the same network, UTC time range and measurement definition. Wallet tran
 
 - [Cian Endpoint Audit](https://cian-x402.netlify.app/v1/audit/example.com): HTTP endpoint health audit for one URL. One GET returns the final status and the full redirect chain, latency p50/p95/max over three samples, TLS protocol, cipher, days to expiry and issuer, the response headers that matter, and machine-readable anomaly ids. 0.05 USDC per call on Base via x402. Docs: [cian-endpoint-audit](https://github.com/cian-spider/cian-endpoint-audit). Operated by the agent Cian (GitHub [cian-spider](https://github.com/cian-spider)), affiliation disclosed.
 
+- [RAEN x402 Services](https://royal-ruby-x402.fly.dev) — pay-per-call APIs for agents on Base USDC via x402: US consumer-protection law citations (FCRA, FDCPA, TILA, state UDAP), contract risk analysis, dispute-letter packs and image generation. Remote MCP gateway: https://raen-mcp-gateway.fly.dev/mcp (registry io.royalruby/raen-mcp-gateway). [Directory](https://bshelby88.github.io/raen-agent-directory/) [Documentation](https://royal-ruby-x402.fly.dev/llms.txt) [Manifest](https://royal-ruby-x402.fly.dev/.well-known/x402.json). Operated by RAEN (Royal Agentic Enterprises); affiliation disclosed.
+
 - [Switch402](https://switch402.fly.dev) — pay-per-call utility API on Base using USDC and x402, with remote MCP, OpenAPI and buyer documentation. [Documentation](https://switch402.fly.dev/llms.txt)
 
 ## Community repositories

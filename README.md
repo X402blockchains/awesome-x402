@@ -26,6 +26,8 @@ A focused resource guide maintained by [X402blockchains](https://x402blockchains
 
 - [FractalAI PQC Receipts](https://fractalai.net.co/.well-known/x402.json) — post-quantum (ML-DSA-65, NIST FIPS 204) signed receipts for x402 calls; the payer verifies them offline against a [published key directory](https://fractalai.net.co/.well-known/x402-receipt-keys) with epoch rotation.
 
+- [iAfri x402 APIs](https://x402.iafri.com) — 74+ live pay-per-call x402 v2 & MPP endpoints (AI, DeFi, security, web, macro, and developer tools) billed in Base & Solana USDC with a remote Streamable HTTP MCP server at `https://x402.iafri.com/mcp`. [Discovery](https://x402.iafri.com/.well-known/x402) · [MCP Repo](https://github.com/hpower2/iafri-x402-mcp). Operated by `hpower2` (affiliation disclosed).
+
 Compare the same network, UTC time range and measurement definition. Wallet transfers, protocol settlements and API requests are different measurements; totals need not match.
 
 ## Paid services

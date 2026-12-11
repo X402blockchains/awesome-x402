@@ -17,6 +17,7 @@ A focused resource guide maintained by [X402blockchains](https://x402blockchains
 - [x402scan](https://www.x402scan.com/) — ecosystem explorer.
 - [Agent402](https://agent402.tools/base) — Base seller discovery and activity views.
 - [Lordevo Agent Directory](https://lordevo.com/agents) — read-only directory of x402 pay-per-call APIs and MCP servers with a search API and a remote MCP server; marks x402 listings whose live 402 quote matches the listed price. [Documentation](https://lordevo.com/llms.txt)
+- [PaidByBots](https://paidbybots.com) - catalog of x402 endpoints with an unpaid-402 check on each listing; search API and MCP endpoint. Operated by Sipiteno Ltd, which also lists its own endpoints there (marked as ours).
 
 - [Extract JSON](https://extract-json.mintfacts.workers.dev) — Text-to-schema-valid-JSON API on Base USDC via x402 at $0.002 per successful call, with a free /extract-lite endpoint and an MCP endpoint at /mcp. ([Docs](https://extract-json.mintfacts.workers.dev/llms.txt))
 

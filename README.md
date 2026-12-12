@@ -48,6 +48,7 @@ Compare the same network, UTC time range and measurement definition. Wallet tran
 
 ## x402 APIs and MCP services
 
+- [money-agent-guard-api & MCP](https://github.com/mheci/money-agent-guard-mcp) — Base Mainnet USDC (`eip155:8453`, `$0.005`/call via x402 or free demo preview) Cloudflare Workers API ([live endpoint](https://money-agent-guard-api.cf-fc2.workers.dev)) & zero-dep stdio MCP server for prompt-injection/jailbreak/unicode-smuggling scanning, SSRF URL guarding, and secret redaction.
 - [NovaCraft x402 API](https://github.com/z121245017-ai/novacraft-x402-api) — Base Mainnet USDC (`eip155:8453`) x402 resource reference (REST and Streamable HTTP `/mcp` via PayAI facilitator) listing Solidity security triage (`$0.05`), token risk briefs (`$0.02`), and launch video storyboards (`$0.03`). Scoped strictly to the Base Mainnet (`eip155:8453`) reference; additional networks or routes described in upstream documentation and individual paid deliveries are outside the scope of this listing. [Base Discovery](https://novacraft-x402-api-981337528602.us-central1.run.app/.well-known/x402.json) · [MCP Endpoint](https://novacraft-x402-api-981337528602.us-central1.run.app/mcp) · [Stdio MCP](https://github.com/z121245017-ai/novacraft-mcp) · [Operator X](https://x.com/royal121245).
 
 ## Suggest a resource

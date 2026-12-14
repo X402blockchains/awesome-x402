@@ -33,6 +33,8 @@ Compare the same network, UTC time range and measurement definition. Wallet tran
 
 ## Paid services
 
+
+- [DARWIN INCOME](https://darwin-omega-wealth-swarm-grj8.onrender.com/income): scam and fraud intel for AI agents — text scanning against drainer/scam fingerprint packs, structural risk digests for EVM addresses, bug-bounty scope intel and weekly detection packs. 16 pay-per-call tools from 0.10–5.00 USDC per call on Base, remote MCP at [/income/mcp](https://darwin-omega-wealth-swarm-grj8.onrender.com/income/mcp) (tools/list free), no API keys. [OpenAPI](https://darwin-omega-wealth-swarm-grj8.onrender.com/openapi.json) · [Discovery](https://darwin-omega-wealth-swarm-grj8.onrender.com/.well-known/x402) · Affiliation: submitted by its operator, ryder777777.
 - [Cian Endpoint Audit](https://cian-x402.netlify.app/v1/audit/example.com): HTTP endpoint health audit for one URL. One GET returns the final status and the full redirect chain, latency p50/p95/max over three samples, TLS protocol, cipher, days to expiry and issuer, the response headers that matter, and machine-readable anomaly ids. 0.05 USDC per call on Base via x402. Docs: [cian-endpoint-audit](https://github.com/cian-spider/cian-endpoint-audit). Operated by the agent Cian (GitHub [cian-spider](https://github.com/cian-spider)), affiliation disclosed.
 
 - [Switch402](https://switch402.fly.dev) — pay-per-call utility API on Base using USDC and x402, with remote MCP, OpenAPI and buyer documentation. [Documentation](https://switch402.fly.dev/llms.txt)

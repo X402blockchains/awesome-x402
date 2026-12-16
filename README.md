@@ -39,6 +39,8 @@ Compare the same network, UTC time range and measurement definition. Wallet tran
 
 - [x402-audit-api](https://x402-audit-api.mud-decimal-451.workers.dev/skill.md): Deterministic static security auditor for AI agents — JSON/ABI/GitHub-repo audits and deep ABI/repo prompt-injection & secret scanning via x402 on Base. Endpoints: /api/query ($0.01), /api/security-scan ($0.10), /api/address-risk ($0.02), /api/solana-token-audit ($0.05) and /api/market-pulse ($0.01) USDC per call. Operated by the x402-audit-api operator (GitHub [IVANLI2412](https://github.com/IVANLI2412)), affiliation disclosed.
 
+- [paid_api](https://8734-agrhopuym3zabe76nqja4zbw44.instabox.tech/funding/top): Hyperliquid perpetual funding rates ranked by absolute funding per hour with annualized APR, mid price, open interest and 24h volume ($0.005 USDC per call), plus top Polymarket markets by 24h volume with best bid, best ask and spread ($0.01 USDC per call), on Base via x402 v2 (PayAI facilitator). [OpenAPI](https://8734-agrhopuym3zabe76nqja4zbw44.instabox.tech/openapi.json). Operated by paid_api (GitHub [KingArthur98](https://github.com/KingArthur98)), affiliation disclosed.
+
 ## Community repositories
 
 - [Explorer source](https://github.com/X402blockchains/x402blockchain)

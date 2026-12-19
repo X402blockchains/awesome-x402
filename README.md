@@ -26,6 +26,7 @@ A focused resource guide maintained by [X402blockchains](https://x402blockchains
 - [Nettrux](https://www.nettrux.ai) — freight logistics platform developing agent-to-agent shipping integrations. Public x402 pay-and-book is not enabled. [Agent guide](https://www.nettrux.ai/agents)
 
 - [FractalAI PQC Receipts](https://fractalai.net.co/.well-known/x402.json) — post-quantum (ML-DSA-65, NIST FIPS 204) signed receipts for x402 calls; the payer verifies them offline against a [published key directory](https://fractalai.net.co/.well-known/x402-receipt-keys) with epoch rotation.
+- [Verified x402](https://verifiedx402.com) — continuously verified directory of paid x402 APIs on Base and Solana; free search and endpoint checks over REST and MCP. Docs: https://verifiedx402.com/llms.txt. Disclosure: I run it.
 
 - [FMF Tools](https://tools.fmf-x402.workers.dev/) — Catalog of pay-per-call MCP APIs for agents via x402 on Base and MPP on Tempo. tools/list is free; no account or API key. Directory MCP: https://tools.fmf-x402.workers.dev/mcp [Documentation](https://tools.fmf-x402.workers.dev/docs) · Affiliation: submitted by its maintainers, FMF Tools.
 

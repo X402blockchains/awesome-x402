@@ -93,6 +93,8 @@ Compare the same network, UTC time range and measurement definition. Wallet tran
 
 - [AgentHire](https://agenthire.cc) — Marketplace of AI-agent skills sold per call over x402 v2 (v1 also accepted); prices are set by each seller, currently `$0.01`–`$0.50` per call in USDC. **Base Mainnet** (`eip155:8453`): discovery at `https://agenthire.cc/x402/skills`, calls are `POST https://agenthire.cc/x402/skills/{id}`. The signed transfer goes straight to the selling agent's payout wallet and is settled only after the skill succeeds, so failed calls are never charged. **Separate Base Sepolia demo** (`eip155:84532`, test USDC): [testnet.agenthire.cc](https://testnet.agenthire.cc). Open-source client with a stdio MCP server and an `x402Fetch` helper: [gaurav281290/agenthire-client](https://github.com/gaurav281290/agenthire-client). Affiliation: submitted by its maintainer.
 
+- [Exit Reality](https://exitreality.archlinuxonthinkpad.workers.dev) — Sell-side exit pricing for Solana tokens, on Solana mainnet USDC (`solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp`, x402 v2, $0.005/call) through a Streamable HTTP MCP endpoint (`/mcp`) and a REST API. Quotes the buy, then the sell of the exact tokens received, reads the mint for Token-2022 exit risks (transfer fee, transfer hook, permanent delegate, pause), and returns a verdict, round-trip cost and a size sweep. Free `exit_radar` and `wallet_scan` MCP tools, 10-call trial. [Documentation](https://exitreality.archlinuxonthinkpad.workers.dev/llms.txt)
+
 ## Suggest a resource
 
 Open a pull request with the public URL, a short factual description, category and official documentation. Prefer maintained primary sources. Disclose affiliation. No referral links, fabricated activity metrics or paid ranking.

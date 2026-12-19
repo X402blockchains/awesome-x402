@@ -39,6 +39,8 @@ Compare the same network, UTC time range and measurement definition. Wallet tran
 
 - [x402-audit-api](https://x402-audit-api.mud-decimal-451.workers.dev/skill.md): Deterministic static security auditor for AI agents — JSON/ABI/GitHub-repo audits and deep ABI/repo prompt-injection & secret scanning via x402 on Base. Endpoints: /api/query ($0.01), /api/security-scan ($0.10), /api/address-risk ($0.02), /api/solana-token-audit ($0.05) and /api/market-pulse ($0.01) USDC per call. Operated by the x402-audit-api operator (GitHub [IVANLI2412](https://github.com/IVANLI2412)), affiliation disclosed.
 
+- [Master AI Labs Agent Store](https://masterailabs.com/store) — Business services an agent can order for its owner (lead packs, short videos, launch kits, agent skill files). The agent sends a request, accepts the offer and pays its per-order x402 v2 link (exact scheme, USDC on Base or Solana). [x402 info](https://masterailabs.com/api/x402), [agents.json](https://masterailabs.com/agents.json)
+
 ## Community repositories
 
 - [Explorer source](https://github.com/X402blockchains/x402blockchain)

@@ -44,6 +44,8 @@ Compare the same network, UTC time range and measurement definition. Wallet tran
 
 - [DARWIN Income](https://darwin-omega-wealth-swarm-jfzg.onrender.com/income): pay-per-call fraud and security intelligence for AI agents over x402 (USDC on Base, no API key). Remote MCP at `https://darwin-omega-wealth-swarm-jfzg.onrender.com/income/mcp` (Streamable HTTP) exposes 17 paid tools ($0.05–$5.00 USDC per tool call: `pack-head` $0.05 to `full-pack` $5.00; `initialize` and `tools/list` free); the free [HTTP catalog](https://darwin-omega-wealth-swarm-jfzg.onrender.com/income/services) lists 6 utility services at $0.05–$0.10 USDC per call. [OpenAPI](https://darwin-omega-wealth-swarm-jfzg.onrender.com/openapi.json) · Affiliation: submitted by its operator, ryder777777.
 
+- [ZapToll](https://zaptoll.com) — Pay-per-call live data tools for AI agents and people (stock and crypto prices, SEC filings, company financials, US property, flood and fire zones, weather, web search and page reading), over remote MCP (https://zaptoll.com/mcp) and x402 v2 with USDC on Base mainnet (`eip155:8453`). Manifest: https://zaptoll.com/.well-known/x402. Maintained by the ZapToll team.
+
 ## Community repositories
 
 - [Explorer source](https://github.com/X402blockchains/x402blockchain)

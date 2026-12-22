@@ -1,0 +1,153 @@
+{
+  "schema": "docsmith.listing.delivered-result-correlation/1",
+  "subject": "Self-paid canary for awesome-x402 listing application PR #60 (NOT customer revenue)",
+  "generated_at_utc": "2026-12-22T12:41:31Z",
+  "label": "SELF-PAID CANARY — not customer revenue, not third-party demand",
+  "network": {
+    "name": "Base mainnet",
+    "chainId": 8453,
+    "network": "eip155:8453",
+    "usdc_contract": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
+  },
+  "payTo": "0x7D3142475b7f1E59908f44990267bA06aBEB7B8D",
+  "payer_eoa": "0x7D3142475b7f1E59908f44990267bA06aBEB7B8D",
+  "payTo_equals_payer": true,
+  "request": {
+    "method": "POST",
+    "url": "https://47.85.56.25.sslip.io/v1/invoice/parse",
+    "content_type": "application/json",
+    "body": {
+      "text": "INVOICE #A-2026-0001\nVendor: Acme Industrial Supply\nDate: 2026-01-02\nTotal Amount Due: .45\nCurrency: USD\n"
+    }
+  },
+  "settlement": {
+    "success": true,
+    "transaction": "0x5ddbdd6e890ee278ed49cbea97233b5c34278013a68554f2c1be354db8f894e5",
+    "network": "eip155:8453",
+    "payer": "0x7D3142475b7f1E59908f44990267bA06aBEB7B8D"
+  },
+  "payment_response": {
+    "success": true,
+    "transaction": "0x5ddbdd6e890ee278ed49cbea97233b5c34278013a68554f2c1be354db8f894e5",
+    "network": "eip155:8453",
+    "payer": "0x7D3142475b7f1E59908f44990267bA06aBEB7B8D"
+  },
+  "onchain": {
+    "transaction_hash": "0x5ddbdd6e890ee278ed49cbea97233b5c34278013a68554f2c1be354db8f894e5",
+    "block_number_hex": "0x424327a",
+    "block_number": 69481082,
+    "status_hex": "0x1",
+    "tx_from_relayer": "0x103040545ac5031a11e8c03dd11324c7333a13c7",
+    "tx_to_usdc_contract": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "logs": [
+      {
+        "event": "AuthorizationUsed (EIP-3009)",
+        "contract": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "authorizer": "0x7d3142475b7f1e59908f44990267ba06abeb7b8d",
+        "nonce": "0xfebe3bc83b610b43e89551f47c551d660ad89941ef8c7d133fd44b74630e0433"
+      },
+      {
+        "event": "Transfer (USDC)",
+        "contract": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "from": "0x7d3142475b7f1e59908f44990267ba06abeb7b8d",
+        "to": "0x7d3142475b7f1e59908f44990267ba06abeb7b8d",
+        "value_atomic": "10000",
+        "value_usdc": "0.01"
+      }
+    ],
+    "note": "Gas was paid by the facilitator relayer (tx_from_relayer); the USDC Transfer moves 0.01 USDC from the operator wallet to the same operator wallet (self-paid canary)."
+  },
+  "delivered_result": {
+    "original_http_capture_retained": false,
+    "observed_at_call_time": {
+      "http_status": 200,
+      "note": "The paid call returned HTTP 200 and the response body parsed as JSON. The original response bytes were not persisted by the 2026-12-12 test harness."
+    },
+    "replay_for_correlation": {
+      "what_it_is": "A fresh free-tier GET /v1/demo?text=<identical request text> response from the live gateway on 2026-12-22, used to show the parser output for the identical input. It is NOT the original paid response bytes and it is not a new payment.",
+      "url": "https://47.85.56.25.sslip.io/v1/demo",
+      "method": "GET",
+      "http_status": 200,
+      "captured_at_utc": "2026-12-22T12:41:31Z",
+      "response_sha256": "cc2e31f91d205bd84a6701a4d6c197e91a537f2cdcf339cf2ee5603c78f3e5db",
+      "response": {
+        "ok": true,
+        "requestId": "req_b6602da6b6664082",
+        "demo": true,
+        "endpoint": "/v1/demo",
+        "note": "Free demo: 5 requests per 3600 seconds per IP. The paid endpoint POST /v1/invoice/parse ($0.01) has no free-tier limit.",
+        "demoDefaultSample": false,
+        "rateLimit": {
+          "limit": 5,
+          "remaining": 4,
+          "windowSeconds": 3600,
+          "resetInSeconds": 3600.0
+        },
+        "result": {
+          "amount": {
+            "value": "45.00",
+            "currency": null,
+            "raw": "45",
+            "confidence": 0.96,
+            "source": "labelled_total",
+            "candidates": [
+              {
+                "value": "45.00",
+                "currency": null,
+                "raw": "45",
+                "hasCents": false,
+                "confidence": 0.96,
+                "source": "labelled_total"
+              }
+            ]
+          },
+          "date": {
+            "iso": "2026-01-02",
+            "raw": "2026-01-02",
+            "confidence": 0.8,
+            "ambiguous": false,
+            "alternative": null,
+            "source": "labelled_date"
+          },
+          "vendor": {
+            "value": "Acme Industrial Supply",
+            "confidence": 0.9,
+            "source": "vendor_label",
+            "candidates": []
+          },
+          "invoiceNumber": {
+            "value": "A-2026-0001",
+            "confidence": 0.9,
+            "source": "pattern"
+          },
+          "currency": {
+            "code": null,
+            "confidence": 0.0
+          },
+          "warnings": [
+            "currency not stated in the document"
+          ],
+          "textChars": 105,
+          "truncated": false
+        },
+        "invoice": {
+          "vendor": "Acme Industrial Supply",
+          "invoiceNumber": "A-2026-0001",
+          "date": "2026-01-02",
+          "total": 45.0
+        },
+        "confidence": {
+          "vendor": 0.9,
+          "invoiceNumber": 0.9,
+          "date": 0.8,
+          "currency": 0.0,
+          "total": 0.96
+        }
+      }
+    },
+    "honest_limit": "No byte-exact correlation of the 2026-12-12 response body with the transaction is retained; the original HTTP response body was not stored. This application does not claim otherwise."
+  },
+  "supporting_files": {
+    "test_harness_sha256": "b9ee5fe6c349b452a3dc2e22b9aac158ff46d09f7f2ceb7d86efd2633250489d"
+  }
+}

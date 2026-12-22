@@ -102,6 +102,8 @@ Ethereum, Arbitrum, Optimism, and Polygon without revealing exact balances; snap
 Receipt](https://certi4.xyz/v/iCBdYTBd) · [llms.txt](https://certi4.xyz/llms.txt) · [skill.md](https://certi4.xyz/skill.md) · Affiliation:
 submitted by the operator (`@BTT21000`).
 
+- [AsterPay](https://asterpay.io/apis/) — Pay-per-call data for AI agents in USDC on Base (`eip155:8453`) via x402 v2 or MPP: EU company and VAT checks, EU tenders, ECB exchange rates, and a check of a payee before the agent signs. Remote MCP at `https://x402.asterpay.io/mcp`, no API key. [OpenAPI](https://x402.asterpay.io/openapi.json). Affiliation: submitted by the operator.
+
 ## Suggest a resource
 
 Open a pull request with the public URL, a short factual description, category and official documentation. Prefer maintained primary sources. Disclose affiliation. No referral links, fabricated activity metrics or paid ranking.

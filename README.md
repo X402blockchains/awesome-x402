@@ -102,6 +102,8 @@ Ethereum, Arbitrum, Optimism, and Polygon without revealing exact balances; snap
 Receipt](https://certi4.xyz/v/iCBdYTBd) · [llms.txt](https://certi4.xyz/llms.txt) · [skill.md](https://certi4.xyz/skill.md) · Affiliation:
 submitted by the operator (`@BTT21000`).
 
+- [DocSmith x402 Document API](https://47.85.56.25.sslip.io) — Pay-per-call document processing over x402 v2 on Base mainnet (USDC `eip155:8453`, scheme `exact`, payTo `0x7D3142475b7f1E59908f44990267bA06aBEB7B8D`): text extraction from PDF, DOCX, TXT, CSV, TSV, JSON or Markdown at $0.02 per document; CSV/TSV normalization at $0.02 per table (up to 1,000 rows) or $0.05 (up to 5,000 rows); invoice parsing into vendor, amount, date, currency and invoice number at $0.01 per invoice. No account or API key. Operated by DocSmith (GitHub [oleenwang](https://github.com/oleenwang)); affiliation disclosed. [Pricing](https://47.85.56.25.sslip.io/v1/pricing) · [x402 discovery](https://47.85.56.25.sslip.io/.well-known/x402) · [OpenAPI](https://47.85.56.25.sslip.io/openapi.json)
+
 ## Suggest a resource
 
 Open a pull request with the public URL, a short factual description, category and official documentation. Prefer maintained primary sources. Disclose affiliation. No referral links, fabricated activity metrics or paid ranking.

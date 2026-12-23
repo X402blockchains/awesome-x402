@@ -101,6 +101,7 @@ Ethereum, Arbitrum, Optimism, and Polygon without revealing exact balances; snap
 (point-in-time spot balance observations only; HTTP 4xx/5xx never settle). [Manifest](https://certi4.xyz/api/x402/info) · [Live
 Receipt](https://certi4.xyz/v/iCBdYTBd) · [llms.txt](https://certi4.xyz/llms.txt) · [skill.md](https://certi4.xyz/skill.md) · Affiliation:
 submitted by the operator (`@BTT21000`).
+- [All AI Data API](https://allai-api.allaihq.workers.dev) — Hosted MCP server and HTTP API for invoice and quote PDFs, template fill, SEPA/NACHA payment files, IBAN and VAT validation and finance calculators. Fixed per-tool prices in USDC on Base via x402 v2, 3 free calls a day. [OpenAPI](https://allai-api.allaihq.workers.dev/openapi.json) · [Repo](https://github.com/aifusionone/allai-mcp). Disclosure: operated by All AI LLC, submitted by the operator.
 
 ## Suggest a resource
 

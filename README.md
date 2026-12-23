@@ -102,6 +102,8 @@ Ethereum, Arbitrum, Optimism, and Polygon without revealing exact balances; snap
 Receipt](https://certi4.xyz/v/iCBdYTBd) · [llms.txt](https://certi4.xyz/llms.txt) · [skill.md](https://certi4.xyz/skill.md) · Affiliation:
 submitted by the operator (`@BTT21000`).
 
+- [SlipHaul](https://sliphaul.com) — Pay-per-call freight paperwork for AI agents and small trucking carriers over x402 v2, USDC on Base Mainnet (`eip155:8453`): 14 endpoints at `https://sliphaul.com/x402/<tool>`, $0.25 to $7.95 per call, including invoice packets from rate confirmations, detention claims, broker or carrier checks, IFTA quarterly prep, cargo damage claim drafts, broker demand letter drafts and toll-to-load matching. Remote MCP at `https://sliphaul.com/mcp` (tool calls need a prepaid API key). [Manifest](https://sliphaul.com/.well-known/x402) · [llms.txt](https://sliphaul.com/llms.txt) · [OpenAPI](https://sliphaul.com/openapi.json) · [Examples](https://github.com/agrandrey-sys/sliphaul-examples) · Affiliation: submitted by the operator.
+
 ## Suggest a resource
 
 Open a pull request with the public URL, a short factual description, category and official documentation. Prefer maintained primary sources. Disclose affiliation. No referral links, fabricated activity metrics or paid ranking.

@@ -44,6 +44,8 @@ Compare the same network, UTC time range and measurement definition. Wallet tran
 
 - [DARWIN Income](https://darwin-omega-wealth-swarm-jfzg.onrender.com/income): pay-per-call fraud and security intelligence for AI agents over x402 (USDC on Base, no API key). Remote MCP at `https://darwin-omega-wealth-swarm-jfzg.onrender.com/income/mcp` (Streamable HTTP) exposes 17 paid tools ($0.05–$5.00 USDC per tool call: `pack-head` $0.05 to `full-pack` $5.00; `initialize` and `tools/list` free); the free [HTTP catalog](https://darwin-omega-wealth-swarm-jfzg.onrender.com/income/services) lists 6 utility services at $0.05–$0.10 USDC per call. [OpenAPI](https://darwin-omega-wealth-swarm-jfzg.onrender.com/openapi.json) · Affiliation: submitted by its operator, ryder777777.
 
+- [KasGate](https://gw.kasgate.app/v1/directory): 9 live pay per call APIs for AI agents priced in native KAS on Kaspa mainnet (`kaspa:mainnet`), including KAS and crypto prices, Kaspa L1 network, address and transaction data, DNS and RDAP lookups, webpage to Markdown, and weather. Unpaid requests return HTTP 402 with x402 `exact`, `kaspa-exact-v1`, and Machine Payments Protocol `method="kaspa"` challenges. Docs: [MPP guide](https://kasgate.app/docs/mpp) · [OpenAPI](https://gw.kasgate.app/openapi.json) · [Discovery](https://gw.kasgate.app/.well-known/x402) · [GitHub](https://github.com/Kasgate/kasgate). Affiliation: submitted by the operator, KasGate.
+
 ## Community repositories
 
 - [Explorer source](https://github.com/X402blockchains/x402blockchain)

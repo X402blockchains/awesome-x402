@@ -102,6 +102,8 @@ Ethereum, Arbitrum, Optimism, and Polygon without revealing exact balances; snap
 Receipt](https://certi4.xyz/v/iCBdYTBd) · [llms.txt](https://certi4.xyz/llms.txt) · [skill.md](https://certi4.xyz/skill.md) · Affiliation:
 submitted by the operator (`@BTT21000`).
 
+- [AestheticData](https://aestheticdata.io) — Pay-per-call aesthetic-medicine data for agents: brand directory, EU aesthetic device subset of public EUDAMED data (14,000+ devices), UDI-DI lookup, and an EU-US check. 0.001-0.005 USDC per call on Base via x402 v2, no account or API key. [OpenAPI](https://api.aestheticdata.io/openapi.json) · [x402 discovery](https://api.aestheticdata.io/.well-known/x402) · [Examples](https://aestheticdata.io/examples)
+
 ## Suggest a resource
 
 Open a pull request with the public URL, a short factual description, category and official documentation. Prefer maintained primary sources. Disclose affiliation. No referral links, fabricated activity metrics or paid ranking.

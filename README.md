@@ -101,6 +101,7 @@ Ethereum, Arbitrum, Optimism, and Polygon without revealing exact balances; snap
 (point-in-time spot balance observations only; HTTP 4xx/5xx never settle). [Manifest](https://certi4.xyz/api/x402/info) · [Live
 Receipt](https://certi4.xyz/v/iCBdYTBd) · [llms.txt](https://certi4.xyz/llms.txt) · [skill.md](https://certi4.xyz/skill.md) · Affiliation:
 submitted by the operator (`@BTT21000`).
+- [Agent Utils x402](https://agent-utils-x402-production.revenue-agent-jw.workers.dev) — 34 pay-per-call x402 v2 routes (USDC on Base Mainnet, `eip155:8453`) with remote Streamable HTTP MCP at `https://agent-utils-x402-production.revenue-agent-jw.workers.dev/mcp`: US public records (SEC EDGAR, FDA, ClinicalTrials.gov, Federal Register, recalls), OFAC sanctions and stablecoin blacklist checks, prompt-injection and PII redaction, a web reader, and preflight checks for Ethereum Glamsterdam gas changes (`POST /v1/glamsterdam-check`, $0.02), Solana Agave v5.0 removals (`POST /v1/agave5-check`, $0.02), EIP-7702/Base USDC security (`POST /v1/7702-audit`, $0.02) and live cross-chain route quotes (`GET /v1/chain-routes`, $0.01). No API key; unpaid calls return HTTP 402. [Discovery](https://agent-utils-x402-production.revenue-agent-jw.workers.dev/.well-known/x402) · [OpenAPI](https://agent-utils-x402-production.revenue-agent-jw.workers.dev/openapi.json) · [llms.txt](https://agent-utils-x402-production.revenue-agent-jw.workers.dev/llms.txt) · Affiliation: submitted by the operator (`@QuiXilver777`).
 
 ## Suggest a resource
 

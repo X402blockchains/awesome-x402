@@ -104,6 +104,7 @@ Ethereum, Arbitrum, Optimism, and Polygon without revealing exact balances; snap
 (point-in-time spot balance observations only; HTTP 4xx/5xx never settle). [Manifest](https://certi4.xyz/api/x402/info) · [Live
 Receipt](https://certi4.xyz/v/iCBdYTBd) · [llms.txt](https://certi4.xyz/llms.txt) · [skill.md](https://certi4.xyz/skill.md) · Affiliation:
 submitted by the operator (`@BTT21000`).
+- [Astraya Oracle](https://astrayaoracle.com/developers) — Astrology, tarot, numerology, I Ching, Human Design bodygraph and cosmic intelligence APIs for AI agents, paid per successful call over x402 v2 in USDC on Base, Solana, Polygon and Arbitrum, with a remote Streamable HTTP MCP server at `https://astrayaoracle.com/mcp`. Failed calls are never charged; every paid response carries an Ed25519 signed receipt, verifiable for free at https://astrayaoracle.com/trust/. [x402 Discovery](https://astrayaoracle.com/.well-known/x402) · [OpenAPI](https://astrayaoracle.com/openapi.json) · [llms.txt](https://astrayaoracle.com/llms.txt) · [Logo](https://astrayaoracle.com/logo.png) · Official X: none (Astraya Oracle has no X account; official channels: [Instagram](https://www.instagram.com/astrayaoracle/), [YouTube](https://www.youtube.com/@astrayaoracle), [Pinterest](https://www.pinterest.com/astrayaoracle/)) · Affiliation: submitted by the Astraya Oracle operator (`arkaduush-code`).
 
 ## Suggest a resource
 

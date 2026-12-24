@@ -109,6 +109,8 @@ submitted by the operator (`@BTT21000`).
 
 - [AestheticData](https://aestheticdata.io) — Pay-per-call aesthetic-medicine data for agents: brand directory, EU aesthetic device subset of public EUDAMED data (14,000+ devices), UDI-DI lookup, and an EU-US check. 0.001-0.005 USDC per call on Base via x402 v2, no account or API key. [OpenAPI](https://api.aestheticdata.io/openapi.json) · [x402 discovery](https://api.aestheticdata.io/.well-known/x402) · [Examples](https://aestheticdata.io/examples)
 
+- [ARC Open Governance Check](https://arcopengovernance.org) — Independent examination of an AI agent's claim, action plan, or artifact, returned as an Ed25519-signed receipt anyone can verify. Base Mainnet USDC (`eip155:8453`) x402 via the PayAI facilitator at `POST https://noetica-public.fly.dev/v1/x402/check` ($0.02 screen / $0.10 standard / $1.00 deep); `POST https://noetica-public.fly.dev/v1/check` gives 3 free checks per actor per UTC day, then HTTP 402 with x402 v1 body and v2 `PAYMENT-REQUIRED` header. Remote Streamable HTTP MCP at `https://noetica-public.fly.dev/mcp` (no key). Discovery: `https://noetica-public.fly.dev/.well-known/x402`. Payment buys scrutiny, never a verdict.
+
 ## Suggest a resource
 
 Open a pull request with the public URL, a short factual description, category and official documentation. Prefer maintained primary sources. Disclose affiliation. No referral links, fabricated activity metrics or paid ranking.

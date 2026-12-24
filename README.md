@@ -102,6 +102,8 @@ Ethereum, Arbitrum, Optimism, and Polygon without revealing exact balances; snap
 Receipt](https://certi4.xyz/v/iCBdYTBd) · [llms.txt](https://certi4.xyz/llms.txt) · [skill.md](https://certi4.xyz/skill.md) · Affiliation:
 submitted by the operator (`@BTT21000`).
 
+- [Magent](https://magentlab.com) — Cited clinical calculators (842) and medical code lookup (ICD-10-CM, RxNorm, LOINC) for AI agents: deterministic published-formula arithmetic, $0.005 per call in USDC on Base Mainnet (`eip155:8453`) via x402 v2, plus Streamable HTTP MCP at `https://magentlab.com/mcp`. Not a medical device. [Discovery](https://api.magentlab.com/.well-known/x402) · [OpenAPI](https://api.magentlab.com/openapi.json) · [MCP docs](https://magentlab.com/docs/mcp) · Affiliation: submitted by the operator.
+
 ## Suggest a resource
 
 Open a pull request with the public URL, a short factual description, category and official documentation. Prefer maintained primary sources. Disclose affiliation. No referral links, fabricated activity metrics or paid ranking.

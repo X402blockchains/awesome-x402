@@ -46,6 +46,8 @@ Compare the same network, UTC time range and measurement definition. Wallet tran
 
 - [ZapToll](https://zaptoll.com) — Pay-per-call live data tools for AI agents and people (stock and crypto prices, SEC filings, company financials, US property, flood and fire zones, weather, web search and page reading), over remote MCP (https://zaptoll.com/mcp) and x402 v2 with USDC on Base mainnet (`eip155:8453`). Paid route: `GET https://zaptoll.com/x402/stock-quote?tickers=NVDA` returns HTTP 402 asking for `0.003` USDC (amount `3000`), scheme `exact`, asset `0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913` (Base USDC), recipient (payTo) `0xC37944C2d2328e7F3409b5feB9B21A2c762dC2dD`; settled through the Coinbase CDP facilitator (`https://api.cdp.coinbase.com/platform/v2/x402`). [Logo](https://zaptoll.com/icon.png) · [Getting started](https://zaptoll.com/docs) · [Support](https://zaptoll.com/docs) (support@zaptoll.com) · [Manifest](https://zaptoll.com/.well-known/x402) · [OpenAPI](https://zaptoll.com/openapi.json) · Official X profile: none. Requested scope: basic resource inclusion only, not paid-activity verification. Operated by Northwest Enterprises Inc; maintained by the ZapToll team.
 
+- [Baywick](https://www.baywick.co.uk/) — UK house price data by postcode district for England and Wales, from HM Land Registry and other public sources. Two pay-per-call x402 v2 routes in USDC on Base Mainnet (`eip155:8453`) via the Coinbase CDP facilitator: area profile ($0.05) and budget comparison ($0.03). [OpenAPI](https://www.baywick.co.uk/openapi.json) · [Discovery](https://www.baywick.co.uk/.well-known/x402)
+
 ## Community repositories
 
 - [Explorer source](https://github.com/X402blockchains/x402blockchain)

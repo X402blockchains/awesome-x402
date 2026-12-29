@@ -51,7 +51,6 @@ Compare the same network, UTC time range and measurement definition. Wallet tran
 
 - [Mirai Agent Checks](https://api.mymirai.online) — Nine pay-per-call HTTP APIs for AI agents over x402 v2 (x402 v1 also accepted), USDC on Base (`eip155:8453`), $0.0015–$0.0019 per call: prompt-injection and secret/PII screening, JSON check and repair, dependency vulnerability lookup (OSV), read-only Base/Ethereum chain reads, domain DNS and RDAP info, ECB exchange rates, phishing URL scoring, OFAC SDN crypto address check, and JSON/YAML/CSV/XML conversion. [llms.txt](https://api.mymirai.online/llms.txt) · [OpenAPI](https://api.mymirai.online/openapi.json) · [x402 discovery](https://api.mymirai.online/.well-known/x402) · Affiliation: submitted by the operator.
 
-
 ## Community repositories
 
 - [Explorer source](https://github.com/X402blockchains/x402blockchain)

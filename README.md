@@ -133,6 +133,8 @@ submitted by the operator (`@BTT21000`).
 
 - [SlipHaul](https://sliphaul.com) — Pay-per-call freight paperwork for AI agents and small trucking carriers over x402 v2, USDC on Base Mainnet (`eip155:8453`): 17 endpoints at `https://sliphaul.com/x402/<tool>`, $0.25 to $4.99 per call, including invoice packets from rate confirmations, detention claims, broker or carrier checks, IFTA quarterly prep, cargo damage claim drafts, broker demand letter drafts and toll-to-load matching. Remote MCP at `https://sliphaul.com/mcp` (tool calls need a prepaid API key). [Manifest](https://sliphaul.com/.well-known/x402) · [llms.txt](https://sliphaul.com/llms.txt) · [OpenAPI](https://sliphaul.com/openapi.json) · [Examples](https://github.com/agrandrey-sys/sliphaul-examples) · Affiliation: submitted by the operator.
 
+- [Exit Reality](https://exitreality.archlinuxonthinkpad.workers.dev) — Sell-side exit pricing for Solana tokens, on Solana mainnet USDC (`solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp`, x402 v2, $0.005/call) through a Streamable HTTP MCP endpoint (`/mcp`) and a REST API. Quotes the buy, then the sell of the exact tokens received, reads the mint for Token-2022 exit risks (transfer fee, transfer hook, permanent delegate, pause), and returns a verdict, round-trip cost and a size sweep. Free `exit_radar` and `wallet_scan` MCP tools, 10-call trial. [Documentation](https://exitreality.archlinuxonthinkpad.workers.dev/llms.txt)
+
 ## Suggest a resource
 
 Open a pull request with the public URL, a short factual description, category and official documentation. Prefer maintained primary sources. Disclose affiliation. No referral links, fabricated activity metrics or paid ranking.

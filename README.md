@@ -53,6 +53,8 @@ Compare the same network, UTC time range and measurement definition. Wallet tran
 
 - [Baywick](https://www.baywick.co.uk/) — UK house price data by postcode district for England and Wales, from HM Land Registry and other public sources. Two pay-per-call x402 v2 routes in USDC on Base Mainnet (`eip155:8453`) via the Coinbase CDP facilitator: area profile ($0.05) and budget comparison ($0.03). [OpenAPI](https://www.baywick.co.uk/openapi.json) · [Discovery](https://www.baywick.co.uk/.well-known/x402)
 
+- [KasGate](https://gw.kasgate.app/v1/directory): 16 live pay per call APIs for AI agents priced in native KAS on Kaspa mainnet (`kaspa:mainnet`), including Kaspa L1 network, UTXO lookup, transaction decode, crypto prices, web utilities (URL screenshot, PDF to Markdown, RSS to JSON, web metadata, domain security), DNS and RDAP lookups, and weather, plus real time L1 webhooks, scoped agent budget keys, one click browser free trials, and `@kasgate/mcp-server` on npm. Unpaid requests return HTTP 402 with x402 `exact`, `kaspa-exact-v1`, and Machine Payments Protocol `method="kaspa"` challenges. Docs: [Directory](https://kasgate.app/directory) · [MPP guide](https://kasgate.app/docs/mpp) · [OpenAPI](https://gw.kasgate.app/openapi.json) · [Discovery](https://gw.kasgate.app/.well-known/x402) · [GitHub](https://github.com/Kasgate/kasgate). Affiliation: submitted by the operator, KasGate.
+
 ## Community repositories
 
 - [Explorer source](https://github.com/X402blockchains/x402blockchain)

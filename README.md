@@ -19,6 +19,7 @@ A focused resource guide maintained by [X402blockchains](https://x402blockchains
 - [Lordevo Agent Directory](https://lordevo.com/agents) — read-only directory of x402 pay-per-call APIs and MCP servers with a search API and a remote MCP server; marks x402 listings whose live 402 quote matches the listed price. [Documentation](https://lordevo.com/llms.txt)
 - [PaidByBots](https://paidbybots.com) - catalog of x402 endpoints with an unpaid-402 check on each listing; search API and MCP endpoint. Operated by Sipiteno Ltd, which also lists its own endpoints there (marked as ours).
 - [x402search.com](https://x402search.com) — search index of pay-per-call x402 and MPP APIs for AI agents; each listing is probed read-only and marked live-verified only when it returns a genuine HTTP 402. Paid agent search via x402 ($0.01 USDC on Base or Solana), free JSON index and stats, and an open-source stdio MCP server ([x402search-mcp](https://github.com/mechatomic1-design/x402search-mcp)). Operated by Overload Studio.
+- [AgentNuma](https://agentnuma.com) — AI agent directory and marketplace with x402 support; publishes an open AGNM-on-Solana x402 payment scheme (non-custodial). [Spec](https://agentnuma.com/x402) · [GitHub](https://github.com/chillbillumbria/x402-agnm)
 
 - [Extract JSON](https://extract-json.mintfacts.workers.dev) — Text-to-schema-valid-JSON API on Base USDC via x402 at $0.002 per successful call, with a free /extract-lite endpoint and an MCP endpoint at /mcp. ([Docs](https://extract-json.mintfacts.workers.dev/llms.txt))
 

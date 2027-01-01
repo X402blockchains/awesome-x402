@@ -31,6 +31,8 @@ A focused resource guide maintained by [X402blockchains](https://x402blockchains
 
 - [FMF Tools](https://tools.fmf-x402.workers.dev/) — Catalog of pay-per-call MCP APIs for agents via x402 on Base and MPP on Tempo. tools/list is free; no account or API key. Directory MCP: https://tools.fmf-x402.workers.dev/mcp [Documentation](https://tools.fmf-x402.workers.dev/docs) · Affiliation: submitted by its maintainers, FMF Tools.
 
+- [Inference Watch](https://inference.watch) — Read-only market-intelligence tracker for 55 decentralized AI inference networks including Base and Solana x402 venues (AntSeed, BlockRun, x402engine, Metaplex x402), separating raw vs. uncached 24h tokens, native settled USD, and per-1M model pricing. Free read-only remote MCP: https://inference.watch/api/mcp · [llms.txt](https://inference.watch/llms.txt) · [Routes JSON](https://inference.watch/api/v1/routes) · Affiliation: submitted by its maintainer (`theYahia`).
+
 Compare the same network, UTC time range and measurement definition. Wallet transfers, protocol settlements and API requests are different measurements; totals need not match.
 
 ## Paid services
